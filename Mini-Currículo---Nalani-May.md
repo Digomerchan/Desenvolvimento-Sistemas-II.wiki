@@ -1,0 +1,1 @@
+Sou Nalani May, tenho 19 anos e estudo sistemas de informação. Atualmente trabalho em uma empresa de cibersegurança como estagiária, me interesso pelas áreas de segurança dos dados, banco de dados e planejamento de sistemas em si
