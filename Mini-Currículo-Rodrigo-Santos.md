@@ -1,0 +1,1 @@
+Me chamo Rodrigo, tenho 19 anos e sou morador da cidade de Osasco em São Paulo, atualmente estou cursando Sistemas de Informação na Universidade Presbiteriana Mackenzie no período noturno. No momento não estou atuando em nenhum estágio, mas tive uma experiência na área de suporte ao cliente. Meu maior interesse é na parte de banco de dados, cybersecurity e programação.
