@@ -1,1 +1,1 @@
-Welcome to the Desenvolvimento-Sistemas-II wiki!
+Sistema de serviços de manicure. O objetivo do nosso projeto é criar um sistema uberizado de serviços de manicure, onde o cliente terá a opção de escolher o serviço/produto em várias profissionais disponíveis.
