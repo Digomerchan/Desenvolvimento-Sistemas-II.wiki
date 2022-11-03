@@ -11,3 +11,7 @@ PROTÓTIPO
 Caso de Uso específico para formas de pagamento
 
 ![Screenshot_6](https://user-images.githubusercontent.com/100171962/198131606-dc2c2aa7-26e0-4428-a3ca-df707ef29f2e.png)
+
+DIAGRAMA DE SEQUÊNCIA
+
+![Diagrama de Sequência - especificação](https://user-images.githubusercontent.com/100171962/199637692-4119bd3b-e06f-4b9d-a989-26014ba5cb68.png)
