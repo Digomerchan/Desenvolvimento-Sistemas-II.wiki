@@ -10,5 +10,5 @@ PROTÓTIPO
 CASO DE USO: AGENDA
 ![Captura de Tela 2022-11-02 às 20 21 22](https://user-images.githubusercontent.com/72558405/199620798-3003aa9d-72df-4493-b83f-683280c78fb1.png)
 
-
-
+CASO DE USO: SEQUENCIA
+![](https://imgur.com/a/SnbAUv6)
