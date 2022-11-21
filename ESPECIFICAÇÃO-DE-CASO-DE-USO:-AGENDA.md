@@ -11,4 +11,4 @@ CASO DE USO: AGENDA
 ![Captura de Tela 2022-11-02 às 20 21 22](https://user-images.githubusercontent.com/72558405/199620798-3003aa9d-72df-4493-b83f-683280c78fb1.png)
 
 CASO DE USO: SEQUENCIA
-![](https://imgur.com/a/SnbAUv6)
+![Captura de Tela 2022-11-21 às 14 52 15](https://user-images.githubusercontent.com/72558405/203126475-69ea4451-1995-4596-ab1a-0e3fd3cfb8bb.png)
