@@ -13,10 +13,8 @@ Caso de Uso específico para formas de pagamento
 ![Screenshot_6](https://user-images.githubusercontent.com/100171962/198131606-dc2c2aa7-26e0-4428-a3ca-df707ef29f2e.png)
 
 DIAGRAMA DE SEQUÊNCIA
+![image](https://user-images.githubusercontent.com/112259694/205529205-32bf3879-57fd-4da1-8c5a-84751381d009.png)
 
-![Diagrama de Sequência - especificação](
-![image](https://user-images.githubusercontent.com/112259694/205529157-3a2013b5-f8e8-4738-a665-7848df855e69.png)
-)
 
 Diagrama de classes de projeto
 
