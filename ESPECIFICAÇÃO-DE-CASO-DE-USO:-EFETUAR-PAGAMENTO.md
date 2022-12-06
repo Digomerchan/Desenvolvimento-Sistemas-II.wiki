@@ -12,8 +12,13 @@ Caso de Uso específico para formas de pagamento
 
 ![Screenshot_6](https://user-images.githubusercontent.com/100171962/198131606-dc2c2aa7-26e0-4428-a3ca-df707ef29f2e.png)
 
-DIAGRAMA DE SEQUÊNCIA
+DIAGRAMA DE Projeto
 ![projetoanarossi](https://user-images.githubusercontent.com/112259694/205544004-902ded6c-55cc-416d-a49e-55774c69fd54.jpg)
+
+
+Diagrama de sequência
+![Diagrama de Sequência - especificação](https://user-images.githubusercontent.com/112259694/205778697-730e3154-8454-4587-86dc-80d06d4660f5.png)
+
 
 
 
